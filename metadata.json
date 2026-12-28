@@ -1,0 +1,6 @@
+{
+  "name": "星云捏捏 · Nebula Gel",
+  "description": "竖屏解压拉丝星云凝胶小游戏，单手拖拉触发流体形变、连击狂热与收集图鉴，适配抖音小站与离线运行。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
